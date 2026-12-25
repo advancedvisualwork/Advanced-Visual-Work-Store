@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cestra | Loja virtual de demonstração</title>
+  <meta name="description" content="Loja virtual de demonstração Cestra, criada pela Advanced Visual Work. Produtos, preços e lojas são exemplos.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2563d4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cestra | Loja virtual de demonstração">
+  <meta property="og:description" content="Loja virtual de demonstração criada pela Advanced Visual Work. Produtos, preços e lojas são exemplos.">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="dados.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#app">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-linha1 container">
+      <a class="logo" href="#/" aria-label="Cestra, ir para o início">
+        <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+          <path d="M9 10V8.5a5 5 0 0 1 10 0V10" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M3.5 10.5h21l-2.2 12.2a2 2 0 0 1-2 1.7H7.7a2 2 0 0 1-2-1.7z" fill="#ffffff"/>
+          <path d="M10.5 14.5v5M14 14.5v5M17.5 14.5v5" stroke="#2563d4" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>cestra</span>
+      </a>
+
+      <form class="busca" role="search" id="form-busca-topo">
+        <label class="sr-only" for="busca-topo">Buscar produtos</label>
+        <input id="busca-topo" name="q" type="search" placeholder="Busque por produto, marca ou loja" autocomplete="off">
+        <button type="submit" aria-label="Buscar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+      </form>
+
+      <a class="acao acao-compras" href="#/compras" aria-label="Minhas compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+        <span class="so-desktop">Minhas compras</span>
+      </a>
+
+      <a class="acao acao-carrinho" id="link-carrinho" href="#/carrinho" aria-label="Carrinho, 0 itens">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h2.5l2.2 11h10.6l2-8H7"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+        <span class="so-desktop">Carrinho</span>
+        <span class="contador" id="contador" aria-hidden="true">0</span>
+      </a>
+    </div>
+
+    <nav class="topo-linha2 container" aria-label="Principal">
+      <div class="cat" id="cat">
+        <button type="button" class="cat-botao" id="cat-botao" aria-expanded="false" aria-controls="cat-menu">
+          Categorias
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6l5 5 5-5"/></svg>
+        </button>
+        <ul class="cat-menu" id="cat-menu" hidden></ul>
+      </div>
+      <a href="#/busca?oferta=1">Ofertas</a>
+      <a href="#/busca?vendidos=1">Mais vendidos</a>
+      <span class="demo-tag">Loja de demonstração</span>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <noscript><p class="container">Esta demonstração precisa de JavaScript ligado no navegador.</p></noscript>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Loja fictícia criada pela Advanced Visual Work para demonstração. Produtos, preços e lojas são exemplos.</p>
+      <p>Desenvolvido por Advanced Visual Work</p>
+      <nav aria-label="Rodapé">
+        <a href="#/">Início</a>
+        <a href="#/busca">Todos os produtos</a>
+        <a href="#/compras">Minhas compras</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
